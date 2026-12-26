@@ -195,8 +195,8 @@ public static class QrBotStrings
             {
                 ContactInformation,
                 [
-                    "Contact the developer: @uthef",
-                    "Связаться с разработчиком: @uthef"
+                    "Contact the developer: @josephevergrey",
+                    "Связаться с разработчиком: @josephevergrey"
                 ]
             },
             {
