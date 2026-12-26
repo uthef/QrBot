@@ -49,7 +49,7 @@ public static class QrBotStrings
                 InvalidQrCodeImage, 
                 [
                     "A single *compressed* image is expected. Try again",
-                    "Принимается только сжатое изображение. Попробуйте снова."
+                    "Принимается только *одно* сжатое изображение за раз. Попробуйте снова."
                 ] 
             },
             {
